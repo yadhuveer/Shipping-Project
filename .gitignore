@@ -1,0 +1,14 @@
+# Node.js
+node_modules
+dist
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# Next.js
+.next/
+out/
